@@ -1,0 +1,132 @@
+{
+  "n_train": 450,
+  "n_test": 150,
+  "metrics": {
+    "length": {
+      "thesis": {
+        "qwk": 0.5921,
+        "mae": 0.6333,
+        "exact": 0.44,
+        "adjacent": 0.9267
+      },
+      "evidence": {
+        "qwk": 0.8672,
+        "mae": 0.2867,
+        "exact": 0.72,
+        "adjacent": 0.9933
+      },
+      "organization": {
+        "qwk": 0.6468,
+        "mae": 0.5733,
+        "exact": 0.48,
+        "adjacent": 0.9467
+      },
+      "language": {
+        "qwk": 0.3919,
+        "mae": 0.7467,
+        "exact": 0.3133,
+        "adjacent": 0.9467
+      },
+      "total": {
+        "qwk": 0.8601,
+        "mae": 1.36
+      },
+      "mean_qwk": 0.6245
+    },
+    "gbr": {
+      "thesis": {
+        "qwk": 0.8023,
+        "mae": 0.38,
+        "exact": 0.6333,
+        "adjacent": 0.9867
+      },
+      "evidence": {
+        "qwk": 0.9129,
+        "mae": 0.2067,
+        "exact": 0.7933,
+        "adjacent": 1.0
+      },
+      "organization": {
+        "qwk": 0.8708,
+        "mae": 0.2733,
+        "exact": 0.7333,
+        "adjacent": 0.9933
+      },
+      "language": {
+        "qwk": 0.8888,
+        "mae": 0.2333,
+        "exact": 0.7733,
+        "adjacent": 0.9933
+      },
+      "total": {
+        "qwk": 0.95,
+        "mae": 0.7333
+      },
+      "mean_qwk": 0.8687
+    },
+    "ridge": {
+      "thesis": {
+        "qwk": 0.9027,
+        "mae": 0.2067,
+        "exact": 0.7933,
+        "adjacent": 1.0
+      },
+      "evidence": {
+        "qwk": 0.9261,
+        "mae": 0.1733,
+        "exact": 0.8267,
+        "adjacent": 1.0
+      },
+      "organization": {
+        "qwk": 0.9078,
+        "mae": 0.2,
+        "exact": 0.8067,
+        "adjacent": 0.9933
+      },
+      "language": {
+        "qwk": 0.8596,
+        "mae": 0.2867,
+        "exact": 0.72,
+        "adjacent": 0.9933
+      },
+      "total": {
+        "qwk": 0.9601,
+        "mae": 0.6667
+      },
+      "mean_qwk": 0.8991
+    },
+    "offline_rules": {
+      "thesis": {
+        "qwk": 0.6968,
+        "mae": 0.62,
+        "exact": 0.4533,
+        "adjacent": 0.9267
+      },
+      "evidence": {
+        "qwk": 0.8688,
+        "mae": 0.3467,
+        "exact": 0.66,
+        "adjacent": 0.9933
+      },
+      "organization": {
+        "qwk": 0.8164,
+        "mae": 0.4533,
+        "exact": 0.6,
+        "adjacent": 0.9467
+      },
+      "language": {
+        "qwk": 0.7468,
+        "mae": 0.5267,
+        "exact": 0.5467,
+        "adjacent": 0.9333
+      },
+      "mean_qwk": 0.7822
+    }
+  },
+  "review_flag": {
+    "flag_rate": 0.3467,
+    "mae_flagged": 0.274,
+    "mae_not_flagged": 0.1862
+  },
+  "selected_model": "ridge"
+}
